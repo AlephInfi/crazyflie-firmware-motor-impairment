@@ -8,3 +8,6 @@ obj-y += position_controller_indi.o
 obj-y += position_controller_pid.o
 obj-y += controller_lee.o
 obj-y += controller_ae483.o
+obj-y += controller_quat.o
+obj-y += motor_fdi.o
+obj-y += observer_mocap.o

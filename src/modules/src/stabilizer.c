@@ -265,7 +265,7 @@ static void controlMotors(const control_t* control) {
   // battery (model name starting with "HW" instead of with "JH"). It is
   // still not clear why.
   // 
-  if (controllerType == ControllerTypeAE483) {
+  if (controllerType == ControllerTypeAE483 || controllerType == ControllerTypeQuat) {
     motorThrustUncapped.motors.m1 = (int32_t) control->m1;
     motorThrustUncapped.motors.m2 = (int32_t) control->m2;
     motorThrustUncapped.motors.m3 = (int32_t) control->m3;

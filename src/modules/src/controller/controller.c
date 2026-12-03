@@ -9,6 +9,7 @@
 #include "controller_brescianini.h"
 #include "controller_lee.h"
 #include "controller_ae483.h"
+#include "controller_quat.h"
 
 #include "autoconf.h"
 
@@ -32,6 +33,7 @@ static ControllerFcns controllerFunctions[] = {
   {.init = controllerBrescianiniInit, .test = controllerBrescianiniTest, .update = controllerBrescianini, .name = "Brescianini"},
   {.init = controllerLeeFirmwareInit, .test = controllerLeeFirmwareTest, .update = controllerLeeFirmware, .name = "Lee"},
   {.init = controllerAE483Init, .test = controllerAE483Test, .update = controllerAE483, .name = "AE483"},
+  {.init = controllerQuatInit, .test = controllerQuatTest, .update = controllerQuat, .name = "AE483Quat"},
   #ifdef CONFIG_CONTROLLER_OOT
   {.init = controllerOutOfTreeInit, .test = controllerOutOfTreeTest, .update = controllerOutOfTree, .name = "OutOfTree"},
   #endif

@@ -28,5 +28,14 @@ void ae483UpdateWithPose(poseMeasurement_t *meas);
 // Functions to receive AE483-specific data sent from client to drone
 void ae483UpdateWithData(const struct AE483Data* data);
 
+// Shared with controller_quat.c: the latest flow (pixels) and range (m)
+// measurements, and the ae483par flags (gains_are_set, use_observer,
+// reset_observer - the last is cleared when read).
+void ae483GetFlowAndRange(float *dpixelx, float *dpixely, float *range);
+bool ae483GainsAreSet(void);
+bool ae483UseObserver(void);
+bool ae483ObserverMocap(void);   // ae483par.obs_mocap: use observer_mocap.c
+bool ae483ConsumeResetObserver(void);
+
 
 #endif //__CONTROLLER_AE483_H__

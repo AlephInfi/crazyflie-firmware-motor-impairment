@@ -36,6 +36,7 @@ typedef enum {
   ControllerTypeBrescianini,
   ControllerTypeLee,
   ControllerTypeAE483,
+  ControllerTypeQuat,     // controller_quat.c (stabilizer.controller = 7)
 #ifdef CONFIG_CONTROLLER_OOT
   ControllerTypeOot,
 #endif
